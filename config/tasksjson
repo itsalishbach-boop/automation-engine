@@ -1,0 +1,9 @@
+{
+    "tasks": [
+        {
+            "name":"My First Project",
+            "type": "print_message",
+            "message": "Hello! My automation engine is working"
+        }
+    ]
+}

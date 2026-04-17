@@ -1,0 +1,10 @@
+{
+    "tasks" : [
+	{ 
+		"name" : "Repeating Task",
+		"type" : "print_message,
+		"message" : "Automation emgine is running!"
+		"schedular" : "every 5 minutes"
+		}
+	}
+}

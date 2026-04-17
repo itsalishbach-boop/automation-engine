@@ -1,0 +1,16 @@
+{
+    "tasks": [
+        {
+            "name": "My First Task",
+            "type": "print_message",
+            "message": "Automation is working!",
+            "schedule": "every 5 minutes"
+        },
+        {
+            "name": "Monitor Downloads",
+            "type": "file_monitor",
+            "folder_path": "/home/alishbach/Downloads",
+            "schedule": "continuous"
+        }
+    ]
+}

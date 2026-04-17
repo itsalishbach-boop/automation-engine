@@ -1,0 +1,23 @@
+{
+    "tasks": [
+        {
+            "name": "Heartbeat Message",
+            "type": "print_message",
+            "message": "Automation engine is running!",
+            "schedule": "every 5 minutes"
+        },
+        {
+            "name": "Log Monitor",
+            "type": "file_monitor",
+            "folder_path": "/home/alishbach/Documents/automation-project/logs",
+            "schedule": "every 10 minutes"
+        },
+        {
+            "name": "Daily Report",
+            "type": "email",
+            "to": "itsalishbach@gmail.com",
+            "subject": "Daily Automation Report",
+            "schedule": "daily at 18:00"
+        }
+    ]
+}
